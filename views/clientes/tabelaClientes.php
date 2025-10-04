@@ -22,7 +22,7 @@ require_once "../../classes/conexao.php";
 	 		<td>Telefone</td>
 	 		<td>CPF</td>
 	 		<td>Editar</td>
-		<td>Excluir</td>
+		<td>Excluir</td>x
 	</tr>
 
 	<?php while($mostrar = mysqli_fetch_row($result)): ?>

@@ -29,7 +29,7 @@ Configure o banco de dados importando o arquivo SQL fornecido.
 Atualize a configuração do banco de dados em config.php.
 
 # Uso
-Inicie seu servidor local e navegue até ele index.phpno seu navegador.
+Inicie seu servidor local e navegue até ele index.php no seu navegador.
 Registre-se ou faça login para acessar os recursos do aplicativo.
 Contribuindo
 Por favor, bifurque o repositório e crie um pull request para quaisquer recursos ou correções. Garanta que seu código siga os padrões de codificação do projeto.
